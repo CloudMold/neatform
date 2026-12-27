@@ -1,0 +1,57 @@
+{
+  "name": "@neatform/sdk",
+  "version": "3.5.0",
+  "description": "Zero-dependency official TypeScript/ESM SDK and CLI for NeatForm — inspect, auto-repair, and generate verified industrial production files (.DST, .SVG, .DXF, .PSD) via REST v1 and Streamable HTTP MCP.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://neatform.app/open-source",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CloudMold/neatform.git",
+    "directory": "packages/sdk"
+  },
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "default": "./index.mjs"
+    },
+    "./cli": "./cli.mjs"
+  },
+  "bin": {
+    "neatform": "./cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "sideEffects": false,
+  "dependencies": {},
+  "scripts": {
+    "test": "node ./smoke.test.mjs"
+  },
+  "keywords": [
+    "neatform",
+    "sdk",
+    "mcp",
+    "model-context-protocol",
+    "rlvr",
+    "embroidery",
+    "dst",
+    "uspto",
+    "patent-svg",
+    "dxf",
+    "cad",
+    "live2d",
+    "psd",
+    "open-core"
+  ]
+}

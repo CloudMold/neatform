@@ -1,0 +1,26 @@
+{
+  "name": "neatform",
+  "version": "3.5.0",
+  "private": true,
+  "description": "NeatForm MIT Open-Core Suite — deterministic industrial file verifiers & L1 repairers (@neatform/verifiers), TypeScript/ESM SDK & CLI (@neatform/sdk), and stdio MCP agent bridge (@neatform/mcp-server).",
+  "license": "MIT",
+  "homepage": "https://neatform.app/open-source",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CloudMold/neatform.git"
+  },
+  "workspaces": [
+    "packages/verifiers",
+    "packages/sdk",
+    "packages/mcp-server"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test:sdk": "node packages/sdk/smoke.test.mjs",
+    "test:mcp": "node packages/mcp-server/smoke.test.mjs",
+    "test:verifiers": "npm --prefix packages/verifiers test",
+    "test": "npm run test:sdk && npm run test:mcp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "@neatform/mcp-server",
+  "version": "3.5.0",
+  "description": "Zero-dependency local stdio MCP bridge for NeatForm (https://neatform.app/api/mcp) — generate, inspect, and repair structured production files from AI agents.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://neatform.app/open-source",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "bin": {
+    "neatform-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "scripts": {
+    "start": "node ./index.mjs",
+    "test": "node ./smoke.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "neatform",
+    "stdio",
+    "json-rpc",
+    "embroidery",
+    "dst",
+    "dxf",
+    "svg",
+    "live2d",
+    "cad",
+    "preflight"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CloudMold/neatform.git",
+    "directory": "packages/mcp-server"
+  }
+}

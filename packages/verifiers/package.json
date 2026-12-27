@@ -1,0 +1,51 @@
+{
+  "name": "@neatform/verifiers",
+  "version": "3.5.0",
+  "description": "Zero-dependency deterministic Viewer + Linter engines for NeatForm (DST, USPTO SVG, DXF/SVG CAD, Live2D PSD).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://neatform.app/open-source",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CloudMold/neatform.git",
+    "directory": "packages/verifiers"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js"
+    },
+    "./samples/*": "./samples/*"
+  },
+  "files": [
+    "dist",
+    "src",
+    "samples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "sideEffects": false,
+  "dependencies": {},
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "generate:samples": "tsx scripts/generate-samples.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
